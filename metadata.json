@@ -1,0 +1,6 @@
+{
+  "name": "TutoresOn-Line",
+  "description": "Plataforma de tutorías académicas online y presenciales que conecta estudiantes con tutores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
